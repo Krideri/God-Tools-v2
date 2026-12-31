@@ -1390,7 +1390,7 @@
     function init() {
         addStyles();
         document.addEventListener("click", onPortraitClick);
-        // Opening the game's own spells menu closes ours (same spot on screen). We never open or close theirs.
+        
         document.addEventListener("click", e => {
             if (e.isTrusted && isMenuOpen() && e.target.closest?.(".btn_gods_spells")) closeMenu();
         }, true);
